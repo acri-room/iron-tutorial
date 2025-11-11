@@ -1,0 +1,8 @@
+*.o
+*.mlir
+*.elf
+*.mlir.prj
+*.xclbin
+*inst.txt
+vadd_host
+__pycache__
